@@ -297,3 +297,10 @@ footer a { display: inline-block; padding: 8px 0; margin-right: 18px; }
   .js .reveal { opacity: 1; transform: none; }
   @view-transition { navigation: none; }
 }
+
+/* Privacy */
+.policy { width: min(720px, 100% - 40px); margin: 0 auto; padding: 30px 0 150px; }
+.policy h2 { margin-top: 44px; font-size: 1.8rem; }
+.policy p, .policy ul { margin-top: 12px; }
+.policy ul { display: grid; gap: 12px; padding-left: 20px; list-style: disc; }
+.policy a { text-underline-offset: 3px; }
