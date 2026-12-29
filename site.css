@@ -146,7 +146,6 @@ section { position: relative; overflow-x: clip; }
 .progress p { display: flex; justify-content: space-between; }
 .track { height: 15px; margin-top: 10px; border-radius: 10px; background: var(--sand); }
 .fill { position: relative; width: 0; height: 100%; border-radius: 10px; background: linear-gradient(90deg, var(--green) 50%, var(--green-dark) 50%); transition: width 0.7s var(--glide); }
-.fill .icon { position: absolute; right: -9px; top: -11px; width: 22px; height: 22px; rotate: 45deg; }
 .task { display: flex; align-items: center; gap: 13px; width: 100%; min-height: 66px; margin-top: 11px; padding: 10px 16px; border: 0; color: inherit; font: inherit; text-align: start; cursor: pointer; transition: transform 0.25s var(--spring), opacity 0.3s; }
 .task:hover { transform: translateY(-2px) scale(1.01); }
 .task:active { transform: scale(0.97); }

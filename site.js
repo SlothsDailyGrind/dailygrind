@@ -127,7 +127,7 @@
     const draw = () => {
       const count = tasks.filter(isDone).length;
       find('demo-count').textContent = `${count} / ${tasks.length}`;
-      find('demo-fill').style.width = `${Math.max(4, (count / tasks.length) * 100)}%`;
+      find('demo-fill').style.width = `${(count / tasks.length) * 100}%`;
       streak.querySelector('strong').textContent = count === tasks.length ? '24' : '23';
       for (const task of tasks) {
         task.button.setAttribute('aria-pressed', String(isDone(task)));
