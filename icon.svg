@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="shape"><rect width="512" height="512" rx="112"/></clipPath>
+    <clipPath id="right"><rect x="256" width="256" height="512"/></clipPath>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#fbbf24"/>
+  <g clip-path="url(#shape)">
+  <g transform="translate(0 88)">
+    <!-- Tuft -->
+    <path d="M196,92 Q214,34 262,48 M250,84 Q282,34 320,56" fill="none" stroke="#a58a6b" stroke-width="30" stroke-linecap="round"/>
+    <path d="M196,92 Q214,34 262,48 M250,84 Q282,34 320,56" fill="none" stroke="#947a5d" stroke-width="30" stroke-linecap="round" clip-path="url(#right)"/>
+    <!-- Head, right half in the shade -->
+    <path d="M20,312 A236,236 0 1 1 492,312 A236,236 0 1 1 20,312Z" fill="#a58a6b"/>
+    <path d="M256,76 A236,236 0 0 1 256,548Z" fill="#947a5d"/>
+    <!-- Face -->
+    <path d="M70,334 A186,178 0 1 1 442,334 A186,178 0 1 1 70,334Z" fill="#f3e6cf"/>
+    <path d="M256,156 A186,178 0 0 1 256,512Z" fill="#e6d5b8"/>
+    <!-- Eyes -->
+    <path d="M80,316 A76,52 0 1 1 232,316 A76,52 0 1 1 80,316Z" fill="#7d5d3e" transform="rotate(-26 156 316)"/>
+    <path d="M280,316 A76,52 0 1 1 432,316 A76,52 0 1 1 280,316Z" fill="#6d4f33" transform="rotate(26 356 316)"/>
+    <path d="M130,312 A34,34 0 1 1 198,312 A34,34 0 1 1 130,312Z M314,312 A34,34 0 1 1 382,312 A34,34 0 1 1 314,312Z" fill="#1f1510"/>
+    <path d="M165,299 A11,11 0 1 1 187,299 A11,11 0 1 1 165,299Z M349,299 A11,11 0 1 1 371,299 A11,11 0 1 1 349,299Z" fill="#ffffff"/>
+    <!-- Nose -->
+    <path d="M218,366 A38,26 0 1 1 294,366 A38,26 0 1 1 218,366Z" fill="#2b1d14"/>
+  </g>
+  </g>
+</svg>

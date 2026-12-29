@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Updates – Daily Grind</title>
+  <meta name="description" content="What is new in each version of Daily Grind, the to-do list with a sloth in it." />
+  <meta name="theme-color" content="#25855b" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="preload" href="fonts/baloo-2.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="sloth.css" />
+  <link rel="stylesheet" href="site.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="updates-page">
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="top">
+    <a class="logo" href="./"><img src="icon.svg" alt="" width="40" height="40" /> Daily Grind</a>
+    <nav aria-label="Pages">
+      <a href="updates.html" aria-current="page">Updates</a>
+      <a class="btn small" href="./#download">Get the app</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="updates-head">
+      <div class="inner">
+        <div class="words">
+          <h1>What's new</h1>
+          <p class="lead">Everything that changed, newest first. The sloth had very little to do with it.</p>
+        </div>
+        <div class="hanger"><button class="mascot" id="updates-sloth" type="button" data-pose="hang" data-mood="idle" aria-label="Pet the sloth"></button></div>
+      </div>
+      <svg class="ground" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 Q240 0 520 40 T1010 40 T1440 26 V91 H0Z" fill="#f8f0e2" /></svg>
+    </section>
+
+    <!-- To add a version: copy an <article>, put it at the top, and move class="newest" to it -->
+    <section class="log-list">
+      <div class="vine" aria-hidden="true"><div class="vine-grown" id="vine"></div></div>
+
+      <article class="newest reveal">
+        <header><h2>0.2.9</h2><time datetime="2026-12-29">December 29, 2026</time></header>
+        <h3>The calendar is back</h3>
+        <ul><li class="fix">The calendar shows your days again. It was empty since 0.2.6; nothing in it was lost</li></ul>
+      </article>
+
+      <article class="reveal">
+        <header><h2>0.2.8</h2><time datetime="2026-12-29">December 29, 2026</time></header>
+        <h3>Beat your best</h3>
+        <ul>
+          <li class="new">A new high score, such as more push-ups than ever, gets a message, confetti and its own sound</li>
+          <li class="better">The app is lighter while the wardrobe, your profile and the emoji list are closed</li>
+        </ul>
+      </article>
+
+      <article class="reveal">
+        <header><h2>0.2.7</h2><time datetime="2026-12-29">December 29, 2026</time></header>
+        <h3>Quicker on its feet</h3>
+        <ul><li class="better">Switching between lying and hanging is about twice as fast</li><li class="better">The wardrobe opens with its first shelf, and adds the rest right after</li></ul>
+      </article>
+
+      <article class="reveal">
+        <header><h2>0.2.6</h2><time datetime="2026-12-29">December 29, 2026</time></header>
+        <h3>A better memory</h3>
+        <ul>
+          <li class="new">Remembers at what time you finished your tasks</li>
+          <li class="better">Stays fast, however long you have been using it</li>
+          <li class="fix">A task you finished and then deleted still counts for that day</li>
+          <li class="fix">The calendar of an imported backup is saved right away</li>
+        </ul>
+      </article>
+
+      <article class="reveal">
+        <header><h2>0.2.5</h2><time datetime="2026-12-28">December 28, 2026</time></header>
+        <h3>Easier to add a task</h3>
+        <ul><li class="better">Times a day, amount and timer are small buttons that show what you chose</li><li class="better">The tutorial explains each of them, and there is an outfit to earn</li></ul>
+      </article>
+
+      <article class="reveal">
+        <header><h2>0.2.4</h2><time datetime="2026-12-28">December 28, 2026</time></header>
+        <h3>On the clock</h3>
+        <ul><li class="new">Timed tasks: tap one to start a countdown, and it completes itself. It goes on while the app is closed</li><li class="new">Report a bug from the settings</li></ul>
+      </article>
+
+      <article class="reveal">
+        <header><h2>0.2.3</h2><time datetime="2026-12-28">December 28, 2026</time></header>
+        <h3>Not today</h3>
+        <ul><li class="new">Slide a task to the right to send it to tomorrow, with undo</li><li class="better">Locked outfits come after the ones you have</li></ul>
+      </article>
+
+      <article class="reveal">
+        <header><h2>0.2.2</h2><time datetime="2026-12-27">December 27, 2026</time></header>
+        <h3>Happy holidays</h3>
+        <ul><li class="new">Outfits for the holidays: a jack-o'-lantern, bunny ears and fireworks</li><li class="new">Rare sloths, a personal trainer for 50 sport tasks, and a stick of dynamite. Careful</li></ul>
+      </article>
+
+      <article class="reveal">
+        <header><h2>0.2.1</h2><time datetime="2026-12-27">December 27, 2026</time></header>
+        <h3>New faces</h3>
+        <ul><li class="new">Choose the size and the face of your sloth</li><li class="new">Green crocs, and a flag for every language</li><li class="better">Starts faster, and what is left to do comes first</li></ul>
+      </article>
+
+      <article class="reveal">
+        <header><h2>0.2.0</h2><time datetime="2026-12-27">December 27, 2026</time></header>
+        <h3>On your home screen</h3>
+        <ul><li class="new">Two widgets with today's tasks and your sloth</li><li class="new">Tasks can ask how many you did</li><li class="new">Our own drawings for the icons of tasks</li></ul>
+      </article>
+
+      <article class="reveal">
+        <header><h2>0.1.0</h2><time datetime="2026-12-24">December 24, 2026</time></header>
+        <h3>A sloth is born</h3>
+        <ul><li class="new">The first version, soon with streaks, outfits, reminders, a tutorial and 20 languages</li></ul>
+      </article>
+    </section>
+  </main>
+
+  <section class="night short">
+    <svg class="edge" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 36 Q300 90 640 44 T1180 50 T1440 34 V91 H0Z" fill="#1b140f" /></svg>
+    <div class="stars" id="stars" aria-hidden="true"></div>
+    <footer><p>Daily Grind, made with patience.</p><p><a href="./">Home</a> <a href="#main">Back to the top</a></p></footer>
+  </section>
+
+  <script src="sloth.js"></script>
+  <script src="icons.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily Grind</title>
+  <meta name="description" content="A to-do list for the things you do every day, with a sloth who cheers you on. Keep your streak, earn outfits, and dress him up." />
+  <meta name="theme-color" content="#fbbf24" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="preload" href="fonts/baloo-2.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="sloth.css" />
+  <link rel="stylesheet" href="site.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="top">
+    <a class="logo" href="./"><img src="icon.svg" alt="" width="40" height="40" /> Daily Grind</a>
+    <nav aria-label="Pages">
+      <a class="wide" href="#try">Try it</a>
+      <a class="wide" href="#wardrobe">Wardrobe</a>
+      <a href="updates.html">Updates</a>
+      <a class="btn small" href="#download">Get the app</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="sun" data-depth="0.35" aria-hidden="true"></div>
+      <svg class="hills far" data-depth="0.22" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 150 Q180 20 380 120 T760 110 T1120 90 T1440 130 V320 H0Z" fill="#f0a92b" />
+        <path d="M250 74 Q320 84 380 120 T760 110 V320 H300Z M970 62 Q1050 60 1120 90 T1440 130 V320 H1000Z" fill="#e39a22" />
+      </svg>
+      <svg class="hills near" data-depth="0.08" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 130 Q220 30 470 120 T940 110 T1440 80 V260 H0Z" fill="#63bb78" />
+        <path d="M250 77 Q360 78 470 120 T940 110 V260 H300Z M1110 146 Q1290 150 1440 80 V260 H1130Z" fill="#56a368" />
+      </svg>
+      <div class="inner">
+        <div class="words">
+          <h1>The to-do list with a sloth in it</h1>
+          <p class="tagline">Gamify your life.</p>
+          <p class="lead">Tick off the things you do every day, keep your streak burning, and earn outfits for a sloth who is very proud of you. Mostly asleep, but proud.</p>
+          <p class="buttons">
+            <a class="btn" data-download href="#download">Coming soon to Android</a>
+            <a class="btn plain" href="#try">Try it right here</a>
+          </p>
+        </div>
+        <div class="phone-spot">
+          <div class="on-phone">
+            <button class="mascot" id="hero-sloth" type="button" data-pose="lay" data-mood="idle" aria-label="Pet the sloth"></button>
+            <div class="phone"><img src="img/today.webp" width="780" height="1600" alt="The app: today's tasks with a progress bar, a level and a 23-day streak" /></div>
+          </div>
+        </div>
+      </div>
+      <svg class="ground" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 Q240 0 520 40 T1010 40 T1440 26 V90 H0Z" fill="#f8f0e2" /></svg>
+    </section>
+
+    <section class="try" id="try">
+      <div class="inner">
+        <div class="words reveal">
+          <h2>Go on, tick something off</h2>
+          <p>This is how it feels. Tap a task when you have done it, and watch the sloth. Tomorrow the list starts fresh by itself.</p>
+          <ul class="facts">
+            <li><span data-icon="repeat"></span> Every day, on certain weekdays or days of the month</li>
+            <li><span data-icon="flame"></span> Finish them all and your streak grows</li>
+            <li><span data-icon="gift"></span> Streaks and levels unlock outfits and sloths</li>
+          </ul>
+        </div>
+        <div class="demo reveal" id="demo">
+          <div class="demo-top">
+            <p class="level"><small>LVL</small><strong id="demo-level">6</strong></p>
+            <p class="demo-title"><strong>Your day</strong><span id="demo-date">Today</span></p>
+            <p class="streak" id="demo-streak"><span data-icon="flame"></span> <strong>23</strong></p>
+          </div>
+          <button class="mascot" id="demo-sloth" type="button" data-pose="lay" data-mood="idle" aria-label="Pet the sloth"></button>
+          <div class="card progress">
+            <p><strong>Today's progress</strong> <strong id="demo-count">0 / 4</strong></p>
+            <div class="track"><div class="fill" id="demo-fill"><span data-icon="leaf"></span></div></div>
+          </div>
+          <div id="demo-tasks"></div>
+          <p class="hidden-text" id="demo-says" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wardrobe" id="wardrobe">
+      <svg class="edge" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 Q200 10 430 46 T900 40 T1440 56 V91 H0Z" fill="#25855b" /></svg>
+      <div class="inner">
+        <div class="words reveal">
+          <h2>He has more clothes than you</h2>
+          <p>More than fifty things to wear, from a scarf after your first day to a cape that takes 500. Some only show up around the holidays, and a few are secret.</p>
+        </div>
+        <div class="stage reveal">
+          <button class="mascot" id="big-sloth" type="button" data-pose="lay" data-mood="idle" aria-label="Pet the sloth"></button>
+          <div class="log" aria-hidden="true"></div>
+          <p class="look-name" id="look-name" aria-live="polite">Just him</p>
+        </div>
+        <div class="closet reveal">
+          <div class="looks" id="looks" role="group" aria-label="Outfits"></div>
+          <div class="buttons">
+            <button class="btn sun-btn" id="surprise" type="button">Surprise me</button>
+            <button class="btn plain" id="pose" type="button" aria-pressed="false">Let him hang</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screens" id="screens">
+      <svg class="edge" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 Q260 80 560 40 T1080 46 T1440 30 V91 H0Z" fill="#fbbf24" /></svg>
+      <div class="inner"><h2 class="reveal">A look around</h2></div>
+      <div class="shots" id="shots" tabindex="0" role="group" aria-label="Screenshots, scroll sideways for more">
+        <figure class="reveal"><div class="phone"><img loading="lazy" src="img/today-dark.webp" width="780" height="1600" alt="Today's tasks in the dark theme" /></div><figcaption><strong>Light or dark</strong> With ten color themes to pick from.</figcaption></figure>
+        <figure class="reveal"><div class="phone"><img loading="lazy" src="img/streak.webp" width="780" height="1600" alt="A big flame with the number 23 and the words 23-day streak" /></div><figcaption><strong>Your streak</strong> Every tenth day the whole screen catches fire.</figcaption></figure>
+        <figure class="reveal"><div class="phone"><img loading="lazy" src="img/calendar.webp" width="780" height="1600" alt="A month in the calendar with the days that were completed" /></div><figcaption><strong>Calendar</strong> See what you did on any day.</figcaption></figure>
+        <figure class="reveal"><div class="phone"><img loading="lazy" src="img/wardrobe.webp" width="780" height="1600" alt="The wardrobe with hats for the sloth" /></div><figcaption><strong>Wardrobe</strong> Mix and match, or let him surprise you.</figcaption></figure>
+        <figure class="reveal"><div class="phone"><img loading="lazy" src="img/profile.webp" width="780" height="1600" alt="The profile with a level, statistics and a chart by weekday" /></div><figcaption><strong>Profile</strong> Your numbers, and 21 achievements.</figcaption></figure>
+        <figure class="reveal"><div class="phone"><img loading="lazy" src="img/add.webp" width="780" height="1600" alt="Adding the task Water the plants" /></div><figcaption><strong>Add a task</strong> Type it, and the icon picks itself.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="more">
+      <svg class="edge" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 Q220 10 480 50 T980 40 T1440 60 V91 H0Z" fill="#f8f0e2" /></svg>
+      <div class="inner">
+        <h2 class="reveal">Small things that help</h2>
+        <ul class="features">
+          <li class="reveal"><span data-icon="💧"></span><div><h3>Several times a day</h3><p>Eight glasses of water is one task with eight taps.</p></div></li>
+          <li class="reveal"><span data-icon="🚶"></span><div><h3>Timers</h3><p>Tap to start a twenty-minute walk. It completes itself when the time is up.</p></div></li>
+          <li class="reveal"><span data-icon="💪"></span><div><h3>High scores</h3><p>Fill in how many push-ups you did. Beat your best and you get confetti.</p></div></li>
+          <li class="reveal"><span data-icon="📞"></span><div><h3>Friendly reminders</h3><p>Only when something is left to do, in the words of the sloth.</p></div></li>
+          <li class="reveal"><span data-icon="😴"></span><div><h3>Days off</h3><p>Sick or on vacation? Pause your streak and pick it up later.</p></div></li>
+          <li class="reveal"><span data-icon="📦"></span><div><h3>Your tasks stay yours</h3><p>No account, and it works offline. Everything is saved on your phone, and you can export a backup.</p></div></li>
+        </ul>
+        <p class="also reveal">Also: two home screen widgets, and 20 languages.</p>
+      </div>
+    </section>
+
+    <section class="night" id="download">
+      <svg class="edge" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 36 Q300 90 640 44 T1180 50 T1440 34 V91 H0Z" fill="#1b140f" /></svg>
+      <div class="stars" id="stars" aria-hidden="true"></div>
+      <div class="moon" data-depth="0.12" aria-hidden="true"></div>
+      <div class="inner">
+        <div class="sleeper reveal">
+          <button class="mascot" id="night-sloth" type="button" data-pose="lay" data-mood="asleep" aria-label="Wake the sloth"></button>
+          <p class="zzz" aria-hidden="true"><span>z</span><span>z</span><span>Z</span></p>
+          <div class="log" aria-hidden="true"></div>
+        </div>
+        <div class="words reveal">
+          <h2>Almost ready for your phone</h2>
+          <p id="download-text">Daily Grind for Android is still being tested. The download will be right here once it is done. He is in no hurry.</p>
+          <p class="buttons">
+            <a class="btn sun-btn" data-download aria-disabled="true">Coming soon to Android</a>
+            <a class="btn plain" href="updates.html">See what's new</a>
+          </p>
+        </div>
+      </div>
+      <footer><p>Daily Grind, made with patience.</p><p><a href="updates.html">Updates</a> <a href="#main">Back to the top</a></p></footer>
+    </section>
+  </main>
+
+  <script src="sloth.js"></script>
+  <script src="icons.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>

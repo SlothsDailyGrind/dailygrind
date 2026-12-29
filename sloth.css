@@ -1,0 +1,142 @@
+/* Made by tools/website-assets.js out of the app. Changes are lost when it runs again */
+.sloth-eyes-happy, .sloth-eyes-closed, .sloth-brows, .sloth-grin, .sloth-frown { display: none; }
+.mascot:is([data-mood="happy"], [data-mood="party"], [data-mood="love"]) :is(.sloth-eyes-happy, .sloth-grin), .mascot[data-mood="asleep"] .sloth-eyes-closed, .mascot:is([data-mood="sad"], [data-mood="confused"]) .sloth-brows, .mascot[data-mood="sad"] .sloth-frown { display: inline; }
+.mascot:is([data-mood="happy"], [data-mood="party"], [data-mood="love"]) :is(.sloth-eyes-open, .sloth-lids, .sloth-smile), .mascot[data-mood="asleep"] :is(.sloth-eyes-open, .sloth-lids), .mascot:is([data-mood="curious"], [data-mood="confused"]) .sloth-lids, .mascot[data-mood="sad"] .sloth-smile { display: none; }
+.sloth-all { transform-origin: 110px 70px 0px; }
+.sloth-body { transform-origin: 122px 70px 0px; animation: 2.4s ease-in-out infinite alternate sloth-breathe; }
+.sloth-head { transform-origin: 80px 58px 0px; transition: transform 0.9s ease-in-out; }
+.sloth-arm { transform-origin: 92px 42px 0px; transition: transform 0.9s ease-in-out; }
+.sloth-leg { transform-origin: 158px 52px 0px; animation: 3s ease-in-out infinite alternate sloth-dangle; }
+.mascot[data-mood="happy"] .sloth-head { transform: rotate(8deg) translateY(-5px); }
+.mascot[data-mood="happy"] .sloth-arm { transform: rotate(-155deg); }
+.mascot[data-mood="party"] .sloth-head { transform: rotate(10deg) translateY(-5px); }
+.mascot[data-mood="party"] .sloth-arm { animation: 0.8s ease-in-out infinite alternate sloth-wave; }
+.mascot[data-mood="party"] .sloth-all { animation: 0.8s ease-in-out infinite alternate sloth-rock; }
+.mascot[data-mood="love"] .sloth-head { animation: 0.7s ease-in-out infinite alternate sloth-nuzzle; }
+.mascot[data-mood="curious"] .sloth-head { transform: rotate(12deg) translateY(-6px); }
+.mascot[data-mood="confused"] .sloth-head { transform: rotate(-9deg) translateY(-7px); }
+.mascot[data-mood="sad"] .sloth-head { transform: rotate(-7deg) translateY(5px); }
+.mascot[data-mood="asleep"] .sloth-head { transform: rotate(-3deg) translateY(2px); }
+.mascot[data-mood="asleep"] .sloth-body { animation-duration: 3.4s; }
+.sloth-size { transform: scale(var(--sloth-size, 1)); transform-origin: 110px 70px 0px; }
+.sloth-skull { transform: scale(var(--sloth-head-size, 1)); transform-origin: 70px 66px 0px; }
+.mascot[data-pose="hang"] .sloth-flip > .sloth-size { transform-origin: 126px 82px 0px; }
+.mascot[data-pose="hang"] .sloth-branch > .sloth-size { transform-origin: 126px -4px 0px; }
+.wearing-hat .under-hat { display: none; }
+.face-awake .sloth-lids, .face-grumpy .sloth-smile, .mascot:is([data-mood="happy"], [data-mood="party"], [data-mood="love"], [data-mood="sad"]) .only-smile, .mascot:is([data-mood="happy"], [data-mood="party"], [data-mood="love"], [data-mood="sad"], [data-mood="confused"]) .only-calm { display: none; }
+.ghost :is(.sloth-flip, .sloth-far-limbs) { opacity: 0.8; }
+.ghost .sloth-flip { filter: drop-shadow(rgb(124, 200, 255) 0px 0px 6px); }
+.ghost .sloth-body > ellipse, .ghost :is(.sloth-leg, .sloth-far-leg) { display: none; }
+.mascot[data-pose="hang"] .ghost .sloth-leg { display: inline; }
+.mascot[data-pose="lay"] .ghost .sloth-flip { translate: 0px -8px; animation: 2.6s ease-in-out infinite alternate ghost-hover; }
+.mascot[data-pose="lay"] .ghost .float-shadow { display: inline; }
+.ghost .sloth-eyes-open circle[fill="#1f1510"] { fill: rgb(165, 240, 255); }
+.ghost :is(.sloth-eyes-happy, .sloth-eyes-closed) { stroke: rgb(165, 240, 255); }
+.mascot[data-mood="smug"] :is(.sloth-smile, .only-smile, .only-calm) { display: none; }
+.mascot[data-mood="smug"] .sloth-head { transform: rotate(6deg) translateY(-4px); }
+.float-shadow, .float-limbs { display: none; }
+.floating :is(.float-shadow, .float-limbs) { display: inline; }
+.floating .sloth-flip { transform: translateY(-20px) rotate(4deg); transform-origin: 110px 50px 0px; animation: 2.8s ease-in-out infinite alternate float-drift; }
+.float-shadow { opacity: 0.2; transform-origin: 112px 73px 0px; animation: 2.8s ease-in-out infinite alternate float-shadow; }
+.floating .sloth-leg { transform: rotate(-76deg); animation: 2.1s ease-in-out infinite alternate float-leg; }
+.floating .sloth-far-leg { transform: rotate(-60deg); transform-origin: 150px 52px 0px; animation: 2.5s ease-in-out infinite alternate float-far-leg; }
+.floating .sloth-arm { transform: rotate(32deg); }
+.floating .sloth-far-arm { transform: rotate(20deg); transform-origin: 106px 44px 0px; }
+.mascot[data-pose="hang"] .sloth-body [data-slot="friend"], .mascot[data-pose="hang"] .friend-arms-down { display: none; }
+.sloth-branch { display: none; }
+.mascot[data-pose="hang"] .sloth-branch { display: inline; }
+.mascot[data-pose="hang"] .sloth-flip { transform: translateY(78px) scaleY(-1); }
+.mascot[data-pose="hang"] .sloth-swing { transform-origin: 143px -160px 0px; animation: 3.6s ease-in-out infinite alternate sloth-swing; }
+.mascot[data-pose="hang"] .sloth-all { transform-origin: 126px 82px 0px; }
+.mascot[data-pose="hang"] .sloth-leg { animation: none; }
+.mascot[data-pose="hang"] .on-pillow .sloth-arm { transform: rotate(-98deg); animation: none; }
+.mascot[data-pose="hang"] .sloth-head-lift { transform: translate(-5px, 91px) scaleY(-1) translate(48px, 42px) rotate(-7deg) translate(-48px, -42px); }
+.mascot[data-pose="hang"] .sloth-head > :nth-child(n+7):not([data-slot="head"], [data-part="hair"]) { translate: -4px; }
+.on-pillow .sloth-head-lift { transform: translateY(-8px); }
+.holding { --arm-rest: 47deg; --arm-sip: 66deg; --hand-rest: -47deg; --hand-sip: -92deg; }
+.mascot[data-pose="hang"] .holding { --arm-rest: 120deg; --arm-sip: 103deg; --hand-rest: -120deg; --hand-sip: -77deg; }
+.holding .sloth-arm, .mascot[data-mood] .holding .sloth-arm, .mascot[data-pose="hang"] .holding .sloth-arm { transform: rotate(var(--arm-rest)); animation: 7s ease-in-out infinite sloth-sip-arm; }
+.holding [data-slot="hand"] { transform: rotate(var(--hand-rest)); transform-origin: 94px 82px 0px; animation: 7s ease-in-out infinite sloth-sip-hand; }
+.mascot[data-pose="hang"] .cup { transform: translateY(164px) scaleY(-1); }
+.mascot[data-pose="hang"] .on-pillow.holding .sloth-leg { transform: rotate(100deg); }
+.mascot[data-pose="hang"] .on-pillow.holding [data-slot="pillow"] { translate: 14px; }
+.holding:has(.watering-can, .dynamite) :is(.sloth-arm, [data-slot="hand"]) { animation: none !important; }
+.mascot[data-boom="bang"] .sloth-flip > .sloth-size { animation: 3s linear boom-soot; }
+.mascot[data-boom="bang"] .sloth-swing { transform-origin: 110px 42px 0px; animation: 0.95s linear boom-throw; }
+.mascot[data-pose="hang"][data-boom="bang"] .sloth-swing { animation: 3.6s ease-in-out infinite alternate sloth-swing, 1.8s ease-in-out boom-swing; }
+.steam { animation: 2.4s ease-in-out infinite steam; }
+@keyframes ghost-hover {
+0% { translate: 0px -5px; }
+100% { translate: 0px -12px; }
+}
+@keyframes float-drift {
+0% { transform: translateY(-17px) rotate(3deg); }
+100% { transform: translateY(-25px) rotate(5deg); }
+}
+@keyframes float-shadow {
+0% { opacity: 0.24; transform: none; }
+100% { opacity: 0.13; transform: scaleX(0.84); }
+}
+@keyframes float-leg {
+0% { transform: rotate(-81deg); }
+100% { transform: rotate(-70deg); }
+}
+@keyframes float-far-leg {
+0% { transform: rotate(-55deg); }
+100% { transform: rotate(-65deg); }
+}
+@keyframes sloth-swing {
+0% { transform: rotate(-0.8deg); }
+100% { transform: rotate(0.8deg); }
+}
+@keyframes sloth-breathe {
+0% { transform: none; }
+100% { transform: scaleY(1.06); }
+}
+@keyframes sloth-dangle {
+0% { transform: rotate(-4deg); }
+100% { transform: rotate(5deg); }
+}
+@keyframes sloth-wave {
+0% { transform: rotate(-175deg); }
+100% { transform: rotate(-135deg); }
+}
+@keyframes sloth-rock {
+0% { transform: rotate(-2deg); }
+100% { transform: rotate(2deg); }
+}
+@keyframes sloth-nuzzle {
+0% { transform: rotate(-3deg); }
+100% { transform: rotate(9deg) translateY(-3px); }
+}
+@keyframes boom-soot {
+0% { filter: none; }
+4%, 65% { filter: brightness(0.5) saturate(0.35); }
+100% { filter: brightness(1) saturate(1); }
+}
+@keyframes boom-throw {
+0% { translate: 0px; rotate: 0deg; animation-timing-function: cubic-bezier(0.2, 0.6, 0.5, 1); }
+45% { translate: 0px -38px; rotate: 190deg; animation-timing-function: cubic-bezier(0.5, 0, 0.8, 0.5); }
+80% { translate: 0px; rotate: 360deg; animation-timing-function: ease-out; }
+90% { translate: 0px -5px; rotate: 360deg; animation-timing-function: ease-in; }
+100% { translate: 0px; rotate: 360deg; }
+}
+@keyframes boom-swing {
+15% { rotate: -9deg; }
+40% { rotate: 7deg; }
+62% { rotate: -4deg; }
+82% { rotate: 2deg; }
+}
+@keyframes sloth-sip-arm {
+0%, 40%, 75%, 100% { transform: rotate(var(--arm-rest)); }
+52%, 64% { transform: rotate(var(--arm-sip)); }
+}
+@keyframes sloth-sip-hand {
+0%, 40%, 75%, 100% { transform: rotate(var(--hand-rest)); }
+52%, 64% { transform: rotate(var(--hand-sip)); }
+}
+@keyframes steam {
+0% { opacity: 0; transform: translateY(4px); }
+50% { opacity: 0.85; }
+100% { opacity: 0; transform: translateY(-5px); }
+}
