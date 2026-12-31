@@ -41,11 +41,13 @@
         <fieldset>
           <legend>What is it about?</legend>
           <label><input type="radio" name="kind" value="Idea" checked /> <span>Idea</span></label>
-          <label><input type="radio" name="kind" value="Problem" /> <span>Problem</span></label>
+          <label><input type="radio" name="kind" value="Bug" /> <span>Bug</span></label>
           <label><input type="radio" name="kind" value="Something else" /> <span>Something else</span></label>
         </fieldset>
         <label for="message">Your message</label>
         <textarea id="message" name="message" rows="7" maxlength="1500" required></textarea>
+        <p class="note" id="app-note"></p>
+        <input type="hidden" id="app" name="app" disabled />
         <label for="email">Your email <small>(only if you want an answer)</small></label>
         <input type="email" id="email" name="email" autocomplete="email" maxlength="200" />
         <div class="buttons">

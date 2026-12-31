@@ -8,6 +8,19 @@
   const status = find('feedback-status');
   const button = form.querySelector('[type="submit"]');
 
+  // "Report a bug" in the app comes here with #kind=bug&app=, what it runs on
+  const from = new URLSearchParams(location.hash.slice(1));
+  const bug = from.get('kind') === 'bug';
+  if (bug) {
+    form.querySelector('[value="Bug"]').checked = true;
+    message.placeholder = 'What went wrong? What did you do just before?';
+  }
+  const app = from.get('app')?.slice(0, 300);
+  if (app) {
+    Object.assign(find('app'), { value: app, disabled: false });
+    find('app-note').textContent = `This is sent along: ${app}`;
+  }
+
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
     if (!message.value.trim()) {
