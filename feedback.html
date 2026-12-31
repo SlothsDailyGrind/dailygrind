@@ -33,7 +33,11 @@
     </section>
 
     <section class="feedback">
-      <form class="card" id="feedback-form">
+      <form class="card" id="feedback-form" action="https://api.web3forms.com/submit" method="post">
+        <input type="hidden" name="access_key" value="a15aa88e-9000-4f37-a246-a134ea3c6619" />
+        <input type="hidden" name="subject" value="Daily Grind feedback" />
+        <input type="hidden" name="from_name" value="Daily Grind website" />
+        <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <fieldset>
           <legend>What is it about?</legend>
           <label><input type="radio" name="kind" value="Idea" checked /> <span>Idea</span></label>
@@ -42,19 +46,13 @@
         </fieldset>
         <label for="message">Your message</label>
         <textarea id="message" name="message" rows="7" maxlength="1500" required></textarea>
+        <label for="email">Your email <small>(only if you want an answer)</small></label>
+        <input type="email" id="email" name="email" autocomplete="email" maxlength="200" />
         <div class="buttons">
-          <button class="btn" type="submit">Open in my mail app</button>
-          <button class="btn plain" type="submit" value="gmail">Open in Gmail</button>
+          <button class="btn" type="submit">Send</button>
         </div>
-        <p class="note">This writes the email for you. It is only sent once you press send there.</p>
         <p class="note" id="feedback-status" role="status"></p>
       </form>
-
-      <p>Nothing opened? Send your message to <a id="address" href="mailto:SlothsDailyGrind+feedback@proton.me">SlothsDailyGrind+feedback@proton.me</a>.</p>
-      <div class="buttons">
-        <button class="btn plain small" type="button" data-copy="address">Copy the address</button>
-        <button class="btn plain small" type="button" data-copy="message">Copy my message</button>
-      </div>
     </section>
   </main>
 

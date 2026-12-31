@@ -1,44 +1,38 @@
 (function () {
   'use strict';
 
-  // The website has no server, so this writes an email that the visitor sends
+  // The website has no server: Web3Forms takes the message and emails it
   const find = (id) => document.getElementById(id);
   const form = find('feedback-form');
   const message = find('message');
   const status = find('feedback-status');
-  const address = find('address').textContent;
+  const button = form.querySelector('[type="submit"]');
 
-  form.addEventListener('submit', (event) => {
+  form.addEventListener('submit', async (event) => {
     event.preventDefault();
-    const subject = `Daily Grind feedback: ${form.elements.kind.value}`;
-    const body = message.value.trim();
-    if (!body) {
+    if (!message.value.trim()) {
       message.value = '';
       form.reportValidity();
       return;
     }
-    if (event.submitter?.value === 'gmail') {
-      const query = new URLSearchParams({ view: 'cm', fs: '1', to: address, su: subject, body });
-      window.open(`https://mail.google.com/mail/?${query}`, '_blank', 'noopener');
-    } else {
-      location.href = `mailto:${address}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.replace(/\r?\n/g, '\r\n'))}`;
+    const data = Object.fromEntries(new FormData(form));
+    data.subject = `Daily Grind feedback: ${data.kind}`;
+    if (!data.email) delete data.email;
+    button.disabled = true;
+    status.textContent = 'Sending…';
+    try {
+      const answer = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(data),
+        signal: AbortSignal.timeout(20000),
+      });
+      if (!(await answer.json()).success) throw new Error('Not accepted');
+      form.reset();
+      status.textContent = 'Sent. Thank you!';
+    } catch {
+      status.textContent = "That didn't work. Your message is still here, so try again in a moment.";
     }
+    button.disabled = false;
   });
-
-  for (const button of document.querySelectorAll('[data-copy]')) {
-    button.addEventListener('click', async () => {
-      const what = button.dataset.copy;
-      const text = what === 'address' ? address : message.value;
-      if (!text.trim()) return message.focus();
-      const label = button.textContent;
-      try {
-        await navigator.clipboard.writeText(text);
-        button.textContent = 'Copied';
-      } catch {
-        status.textContent = `Copying didn't work. Select the ${what} and copy it yourself.`;
-        return;
-      }
-      setTimeout(() => (button.textContent = label), 2000);
-    });
-  }
 })();
