@@ -35,6 +35,36 @@
 
     <section class="feedback">
       <form class="card" id="feedback-form" action="https://api.web3forms.com/submit" method="post">
+        <!-- He looks over the edge, at y=70 of the drawing, and holds on -->
+        <svg class="peek" viewBox="0 0 200 96" aria-hidden="true" stroke-linecap="round">
+          <clipPath id="peek-above"><rect x="0" y="0" width="200" height="70" /></clipPath>
+          <clipPath id="peek-shade"><rect x="100" y="0" width="100" height="96" /></clipPath>
+          <g clip-path="url(#peek-above)">
+            <g transform="translate(52 6)">
+              <path d="M39 16 Q41 8 48.5 10 M46.5 14 Q51 7.5 57 11" fill="none" stroke="#a58a6b" stroke-width="4.2" />
+              <ellipse cx="48" cy="42" rx="33" ry="28.5" fill="#a58a6b" />
+              <ellipse cx="48" cy="46" rx="26" ry="21.5" fill="#f3e6cf" />
+              <g clip-path="url(#peek-shade)" transform="translate(-52 -6)">
+                <ellipse cx="100" cy="48" rx="33" ry="28.5" fill="#937b5f" />
+                <ellipse cx="100" cy="52" rx="26" ry="21.5" fill="#e3d7c2" />
+              </g>
+              <ellipse cx="34.5" cy="45" rx="10.6" ry="7.4" fill="#7d5d3e" transform="rotate(-26 34.5 45)" />
+              <ellipse cx="61.5" cy="45" rx="10.6" ry="7.4" fill="#6d4f33" transform="rotate(26 61.5 45)" />
+              <g class="eyes">
+                <circle cx="35.5" cy="44.5" r="4.9" fill="#1f1510" /><circle cx="60.5" cy="44.5" r="4.9" fill="#1f1510" />
+                <circle cx="37.2" cy="42.7" r="1.7" fill="#fff" /><circle cx="62.2" cy="42.7" r="1.7" fill="#fff" />
+              </g>
+              <ellipse cx="48" cy="51" rx="5.4" ry="3.7" fill="#2b1d14" />
+              <path d="M39.5 57.5 Q48 64 56.5 57.5" fill="none" stroke="#2b1d14" stroke-width="2.4" />
+            </g>
+          </g>
+          <path d="M72 72 Q60 62 50 68" fill="none" stroke="#8a7052" stroke-width="15" />
+          <path d="M128 72 Q140 62 150 68" fill="none" stroke="#79654e" stroke-width="15" />
+          <ellipse cx="49" cy="71" rx="13" ry="10" fill="#8a7052" />
+          <ellipse cx="151" cy="71" rx="13" ry="10" fill="#79654e" />
+          <path d="M42 74 V86 M49 75 V89 M56 74 V86" stroke="#f3e6cf" stroke-width="4" />
+          <path d="M144 74 V86 M151 75 V89 M158 74 V86" stroke="#e6d5b8" stroke-width="4" />
+        </svg>
         <input type="hidden" name="access_key" value="a15aa88e-9000-4f37-a246-a134ea3c6619" />
         <input type="hidden" name="subject" value="Daily Grind feedback" />
         <input type="hidden" name="from_name" value="Daily Grind website" />

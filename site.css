@@ -316,7 +316,11 @@ footer a { display: inline-block; padding: 8px 0; margin-right: 18px; }
 
 /* Feedback */
 .feedback { width: min(720px, 100% - 40px); margin: 0 auto; padding: 30px 0 150px; }
-.feedback form { padding: 26px; margin-bottom: 30px; }
+.feedback form { position: relative; margin: 52px 0 30px; padding: 26px; }
+/* The claws are 18px below the edge of the panel, just above what is written in it */
+.feedback .peek { position: absolute; left: 50%; bottom: calc(100% - 26px); width: 200px; translate: -50%; overflow: visible; pointer-events: none; }
+.peek .eyes { transform-origin: 48px 44.5px; animation: blink 5s infinite; }
+@keyframes blink { 0%, 94%, 100% { transform: none; } 97% { transform: scaleY(0.1); } }
 .feedback fieldset { display: flex; flex-wrap: wrap; gap: 10px; border: 0; padding: 0; margin-bottom: 22px; }
 .feedback legend, .feedback label[for] { display: block; margin-bottom: 8px; font-weight: 700; }
 .feedback label[for="email"] { margin-top: 18px; }
